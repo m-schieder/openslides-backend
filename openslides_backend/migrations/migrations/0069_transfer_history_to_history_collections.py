@@ -22,7 +22,7 @@ class Migration(BaseModelMigration):
     """
 
     target_migration_index = 70
-    chunk_length = 1000
+    chunk_length = 100
 
     def migrate_models(self) -> list[BaseRequestEvent] | None:
         collections = ["motion", "assignment", "user"]
