@@ -68,6 +68,8 @@ class Environment(Env):
         "DB_POOL_MAX_IDLE": "60",
         "DB_POOL_RECONNECT_TIMEOUT": "300",
         "DB_POOL_NUM_WORKERS": "2",
+        "DB_PREPARE_THRESHOLD": "5",
+        "DB_PREPARED_MAX": "20",
     }
 
     def __init__(self, os_env: Any, *args: Any, **kwargs: Any) -> None:

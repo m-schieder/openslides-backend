@@ -55,6 +55,8 @@ def create_os_conn_pool(open: bool = True) -> ConnectionPool[Connection[rows.Dic
         kwargs={
             "autocommit": True,
             "row_factory": rows.dict_row,
+            "prepare_threshold": int(env.DB_PREPARE_THRESHOLD) if env.DB_PREPARE_THRESHOLD else None,
+            "prepared_max": int(env.DB_PREPARED_MAX) if int(env.DB_PREPARED_MAX) else None,
         },
         min_size=int(env.DB_POOL_MIN_SIZE),
         max_size=int(env.DB_POOL_MAX_SIZE),
