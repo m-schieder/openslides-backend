@@ -1,6 +1,8 @@
 override SERVICE=backend
 override paths = openslides_backend/ tests/ cli/
 
+Test
+
 # Build images for different contexts
 
 build-prod:
